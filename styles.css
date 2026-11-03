@@ -155,7 +155,7 @@ body {
   left: 0;
   height: 3px;
   width: 0%;
-  background: linear-gradient(90deg, var(--accent), #00d4ff);
+  background: var(--accent);
   box-shadow: 0 0 12px var(--accent-glow);
   z-index: 1100;
   transition: width 0.08s linear;
